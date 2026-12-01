@@ -726,96 +726,480 @@ footer span {
         grid-template-columns: 1fr;
     }
 }
-
-/* COMMUNITY SERVER PROJECT VIEWER */
-.project-modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 2000;
-    background: rgba(0,0,0,.94);
-    backdrop-filter: blur(10px);
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
-
-.project-modal.show {
-    display: flex;
-}
-
-.project-modal-content {
-    width: 100%;
-    max-width: 1100px;
-    background: var(--surface);
-    border: 1px solid var(--green);
-    border-radius: 12px;
-    padding: 18px;
-    box-shadow: 0 0 35px rgba(57,255,136,.15);
-}
-
-.project-modal-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 15px;
-}
-
-.project-modal-top h3 {
-    color: var(--green);
-    font-family: 'Orbitron', sans-serif;
-    font-size: 14px;
-}
-
-.project-modal-close {
-    background: none;
-    border: none;
-    color: var(--green);
-    font-size: 32px;
-    cursor: pointer;
-}
-
-.project-modal-image {
-    display: block;
-    width: 100%;
-    max-height: 70vh;
-    object-fit: contain;
-    background: #000;
-    border-radius: 7px;
-}
-
-.project-modal-controls {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-top: 15px;
-}
-
-.project-modal-controls button {
-    background: transparent;
-    border: 1px solid var(--green);
-    color: var(--green);
-    padding: 10px 16px;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-.project-modal-controls button:hover {
-    background: var(--green);
-    color: #000;
-}
-
-#projectImageCounter {
-    color: var(--green);
-    font-size: 12px;
-}
-
-@media(max-width: 600px) {
-    .project-modal { padding: 10px; }
-    .project-modal-content { padding: 12px; }
-    .project-modal-controls button { padding: 9px 11px; font-size: 11px; }
-}
-
 </style>
 </head>
+
+<body>
+
+<div class="background-glow"></div>
+<div class="grid-bg"></div>
+
+<!-- NAVIGATION -->
+
+<header>
+    <a href="#home" class="logo">KANTO<span>.</span>WORKS</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Contact Me</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content reveal">
+
+        <div class="status">
+            <span class="status-dot"></span>
+            DISCORD SERVER DEVELOPER
+        </div>
+
+        <h1>BUILD.<br>MANAGE.<br><span>ORGANIZE.</span></h1>
+
+        <h3>Welcome to KANTO WORKS.</h3>
+
+        <p>
+            I specialize in creating, organizing, and managing
+            Discord servers. From server structure and role
+            configuration to bot setup and moderation systems,
+            I help build organized and functional Discord communities.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary">
+                Explore Services <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Contact Me <i class="fa-brands fa-discord"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="terminal reveal">
+
+        <div class="terminal-head">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <span>KANTO_TERMINAL.exe</span>
+        </div>
+
+        <div class="terminal-body">
+            <div class="muted">// KANTO WORKS SYSTEM</div>
+            <div><span class="green">></span> Initializing portfolio...</div>
+            <div><span class="green">></span> Loading services...</div>
+            <div><span class="green">></span> Checking server systems...</div>
+            <br>
+            <div class="success">[SUCCESS] Portfolio Loaded</div>
+            <div class="success">[SUCCESS] Services Available</div>
+            <div class="success">[SYSTEM] Ready to Manage</div>
+            <br>
+            <div class="green">> Welcome, Administrator_</div>
+        </div>
+
+        <div class="terminal-footer">
+            KANTO WORKS // DISCORD UTILITY SYSTEM
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="reveal">
+        <div class="section-label">01 / ABOUT ME</div>
+        <h2 class="section-title">Who <span>Am I?</span></h2>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-text reveal">
+            <p>
+                Hello! Welcome to KANTO WORKS. I am a Discord
+                Server Developer focused on server management,
+                organization, configuration, and community systems.
+            </p>
+
+            <p>
+                My goal is to help Discord communities become
+                more organized, accessible, and easier to manage.
+                I focus on creating clean server structures,
+                properly configured permissions, and useful
+                management systems.
+            </p>
+
+            <p>
+                Whether it is a new server or an existing
+                community that needs improvement, I aim to
+                provide practical and organized solutions.
+            </p>
+        </div>
+
+        <div class="about-card reveal">
+            <h3><i class="fa-solid fa-terminal" style="color:var(--green)"></i> PROFILE INFORMATION</h3>
+
+            <div class="info-row">
+                <span>Developer Name</span>
+                <span>KANTO WORKS</span>
+            </div>
+
+            <div class="info-row">
+                <span>Specialization</span>
+                <span>Discord Development</span>
+            </div>
+
+            <div class="info-row">
+                <span>Focus</span>
+                <span>Server Management</span>
+            </div>
+
+            <div class="info-row">
+                <span>Platform</span>
+                <span>Discord</span>
+            </div>
+
+            <div class="info-row">
+                <span>Work Type</span>
+                <span>Server Organization</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+    <div class="reveal">
+        <div class="section-label">02 / WHAT I DO</div>
+        <h2 class="section-title">My <span>Services</span></h2>
+        <p class="section-desc">
+            Services focused on improving Discord server
+            structure, functionality, and management.
+        </p>
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+            <h3>Server Setup</h3>
+            <p>Creating and configuring Discord servers with organized structures and essential channels.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-folder-tree"></i></div>
+            <h3>Channel Organization</h3>
+            <p>Organizing categories, text channels, voice channels, and server layouts.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-user-shield"></i></div>
+            <h3>Roles & Permissions</h3>
+            <p>Configuring roles, access levels, and permissions for proper server management.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+            <h3>Bot Configuration</h3>
+            <p>Setting up Discord bots for moderation, automation, utilities, and server assistance.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Moderation Systems</h3>
+            <p>Establishing moderation tools, rules, staff permissions, and management systems.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-list-check"></i></div>
+            <h3>Rules & Guidelines</h3>
+            <p>Creating organized server rules, guidelines, and information channels for members.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+    <div class="reveal">
+        <div class="section-label">03 / MY WORK</div>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <p class="section-desc">
+            Examples of Discord server development and
+            organization projects.
+        </p>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card reveal">
+            <div class="project-image">
+                <i class="fa-brands fa-discord"></i>
+            </div>
+            <div class="project-info">
+                <h3>Community Server Setup</h3>
+                <p>
+                    An organized community server structure
+                    featuring categories, channels, roles,
+                    and member access.
+                </p>
+                <div class="tags">
+                    <span>SERVER SETUP</span>
+                    <span>ORGANIZATION</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card reveal">
+            <div class="project-image">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="project-info">
+                <h3>Moderation System</h3>
+                <p>
+                    A structured moderation setup with
+                    staff roles, permission management,
+                    and moderation tools.
+                </p>
+                <div class="tags">
+                    <span>MODERATION</span>
+                    <span>PERMISSIONS</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card reveal">
+            <div class="project-image">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+            <div class="project-info">
+                <h3>Bot Configuration</h3>
+                <p>
+                    Discord bot integration and configuration
+                    for automated moderation and utility features.
+                </p>
+                <div class="tags">
+                    <span>BOTS</span>
+                    <span>AUTOMATION</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card reveal">
+            <div class="project-image">
+                <i class="fa-solid fa-gears"></i>
+            </div>
+            <div class="project-info">
+                <h3>Server Management</h3>
+                <p>
+                    A management-focused server structure
+                    designed for organized staff operations
+                    and community administration.
+                </p>
+                <div class="tags">
+                    <span>MANAGEMENT</span>
+                    <span>STAFF SYSTEM</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <p style="color:var(--muted);font-size:11px;margin-top:22px;">
+       
+    </p>
+
+</section>
+
+<!-- PROCESS -->
+
+<section id="process">
+
+    <div class="reveal">
+        <div class="section-label">04 / WORKFLOW</div>
+        <h2 class="section-title">My <span>Process</span></h2>
+        <p class="section-desc">
+            A simple workflow for organizing and developing
+            Discord servers.
+        </p>
+    </div>
+
+    <div class="process-grid">
+
+        <div class="process-card reveal">
+            <div class="process-number">01</div>
+            <h3>Consultation</h3>
+            <p>Understanding the server's purpose, requirements, and goals.</p>
+        </div>
+
+        <div class="process-card reveal">
+            <div class="process-number">02</div>
+            <h3>Planning</h3>
+            <p>Preparing the server structure, roles, channels, and systems.</p>
+        </div>
+
+        <div class="process-card reveal">
+            <div class="process-number">03</div>
+            <h3>Development</h3>
+            <p>Setting up and configuring the required Discord features.</p>
+        </div>
+
+        <div class="process-card reveal">
+            <div class="process-number">04</div>
+            <h3>Final Review</h3>
+            <p>Checking the server organization, permissions, and functionality.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="reveal">
+        <div class="section-label">05 / GET IN TOUCH</div>
+        <h2 class="section-title">Let's Build Something <span>Great.</span></h2>
+
+        <p class="section-desc">
+            Need help organizing, configuring, or managing
+            your Discord server? Feel free to contact me.
+        </p>
+    </div>
+
+    <div class="contact-box reveal">
+
+        <i class="fa-brands fa-discord discord-icon"></i>
+
+        <h3>CONTACT KANTO WORKS</h3>
+
+        <p>
+            For inquiries, collaborations, and Discord
+            server development services.
+        </p>
+
+        <!-- CHANGE YOUR DISCORD USERNAME HERE -->
+        <a href="https://discord.com/users/YOUR_DISCORD_USER_ID"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-discord"></i>
+            Contact Me on Discord
+        </a>
+
+        <p style="margin-top:20px;margin-bottom:0;font-size:11px;">
+            Discord:emieljune.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div>
+        © <span id="year"></span> <span>KANTO WORKS</span>. All Rights Reserved.
+    </div>
+
+    <div class="footer-socials">
+        <a href="#home" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+        <a href="#services" aria-label="Services"><i class="fa-solid fa-gears"></i></a>
+        <a href="#contact" aria-label="Contact"><i class="fa-brands fa-discord"></i></a>
+    </div>
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("show");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+    menuBtn.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+});
+
+// REVEAL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// ACTIVE NAVIGATION
+
+const sections = document.querySelectorAll("section[id]");
+const navItems = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+
+        if (window.scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navItems.forEach(link => {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>
